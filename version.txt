@@ -1,7 +1,5 @@
-version=0.11.0
-windows=db3f2364a0fee42ca26168096a12c6f19f701f57b61dbc105d6a7641153f669c 18858496
-mac=842ec2ed193c6f5e0d83b25b1edf5b419286942294f23b751ba34cdacdfb5351 14012527
-nouveau=La PSP arrive, en essai : programmes amateurs et jeux déjà déchiffrés.
-nouveau=La manette vibre quand le jeu le demande.
-nouveau=Jeu à deux sur PlayStation et PlayStation 2, avec une deuxième manette.
-nouveau=L'image du jeu est gardée à chaque succès gagné.
+version=0.12.0
+windows=66db0b54830f8f3644c84cd7fc5d7f2773fa16b0c69e79ba3aee2afa5b0c3556 19555840
+mac=2e3cc5aa61ecd6b5485612802587f7517a6fe52041be324004fc76a7fd02a0c9 14631914
+nouveau=Le GameCube arrive, en essai : copies de disque en .iso, .gcm, .ciso, .gcz ou .rvz.
+nouveau=Jeu à deux et vibrations y marchent aussi.

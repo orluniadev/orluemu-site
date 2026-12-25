@@ -1,0 +1,4 @@
+version=0.10.0
+windows=4a2a9ca2584adb8977f06b04751b90ef101cf1af3cdca2acf146d85573c5acbc 18186240
+mac=c0f5d4d3b5519fcbdb6ec9bdfe86776715bc7a754148995959c28aa26cace7e8 13438204
+nouveau=Moments figés : F5 fige ta partie, F8 y revient, sur toutes les consoles.
